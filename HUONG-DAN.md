@@ -1,4 +1,4 @@
-# Truyện Dịch 0.3.1: hướng dẫn dùng
+# Truyện Dịch 0.3.2: hướng dẫn dùng
 
 App đọc truyện trên Windows. Bạn thả ảnh vào, app tự đọc chữ, tự nhận nhân vật, tự dịch rồi hiện bản tiếng Việt đè lên trang. Ảnh gốc không bị sửa.
 
@@ -29,6 +29,10 @@ Kéo ảnh hoặc cả thư mục thả vào cửa sổ. Bấm **Mở ảnh** ha
 - **Một câu:** bấm vào câu đó để sửa lời dịch, người nói hoặc kiểu chữ. Câu có chấm vàng là câu app chưa chắc ai nói.
 - **Tên hoặc xưng hô:** bấm **Nhân vật**.
 - **Muốn duyệt nhân vật trước khi dịch:** bấm **Cách dịch**, chọn **Hỏi tôi về nhân vật trước khi dịch**.
+
+## Nền phía sau chữ
+
+App chỉ xóa nét chữ gốc rồi lấp bằng nền ngay bên cạnh: nền trơn, nền chuyển màu hoặc nền chấm. Câu bạn tự gõ cũng vậy. Chữ nằm trên tranh thì có viền mảnh cho dễ đọc, không còn ô trắng che nhân vật. Nét tranh nằm đúng dưới chữ gốc thì vốn đã bị chữ che mất, nên chỗ đó chỉ còn nền. Nhấn phím cách để xem lại trang gốc.
 
 ## Kiểu chữ
 
