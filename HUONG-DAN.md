@@ -1,4 +1,4 @@
-# Truyện Dịch 0.2.0: hướng dẫn dùng
+# Truyện Dịch 0.3.0: hướng dẫn dùng
 
 App đọc truyện trên Windows. Bạn thả ảnh vào, app tự đọc chữ, tự nhận nhân vật, tự dịch rồi hiện bản tiếng Việt đè lên trang. Ảnh gốc không bị sửa.
 
@@ -34,6 +34,12 @@ Kéo ảnh hoặc cả thư mục thả vào cửa sổ. Bấm **Mở ảnh** ha
 
 App tự chọn font theo loại chữ: thoại, suy nghĩ và lời dẫn, thì thầm (nhỏ), la hét (to, in hoa), tiêu đề và sfx. Từ được nhấn trong câu cũng đổi font. App chọn sai thì bấm vào câu rồi đổi ở ô **Kiểu chữ**.
 
+## Làm nét ảnh
+
+App tự chỉnh ảnh lúc hiển thị cho dễ đọc: san đều chỗ sáng chỗ tối, trả giấy ố vàng về màu trắng, tăng tương phản, giảm nhiễu, làm nét nhẹ và xoay thẳng trang bị nghiêng. Trang đã rõ sẵn thì app giữ nguyên và nút ghi "Ảnh đã rõ sẵn".
+
+Tắt nút **Làm nét ảnh** ở góc dưới (hoặc nhấn phím N) để xem ảnh gốc. App không vẽ thêm phần bị thiếu, không sửa file ảnh và không lưu ảnh đã chỉnh.
+
 ## Cập nhật
 
 Mỗi lần mở, app tự xem có bản mới không và tải sẵn. Tải xong thì hiện thanh **Cập nhật ngay**. Bấm **Để sau** thì lần mở tới app tự lên bản mới. Key, bản dịch và nhân vật được giữ nguyên. File tải về được đối chiếu với bản gốc trước khi thay, và nếu bản mới không mở được thì app quay về bản cũ.
@@ -55,6 +61,7 @@ Mỗi lần mở, app tự xem có bản mới không và tải sẵn. Tải xon
 | ← → | Lật trang theo chiều đọc của truyện |
 | Page Up, Page Down | Trang trước, trang sau |
 | Phím cách | Đổi qua lại giữa bản dịch và bản gốc |
+| N | Bật tắt làm nét ảnh |
 | Z | Đổi cỡ trang |
 | Ctrl + lăn chuột | Phóng to, thu nhỏ |
 | Esc | Bỏ chọn câu đang sửa |
@@ -65,7 +72,7 @@ Mỗi lần mở, app tự xem có bản mới không và tải sẵn. Tải xon
 - Tiếng động vẽ nghiêng hoặc cách điệu hay bị bỏ sót hoặc đọc sai.
 - Hai bóng thoại dính nhau của cùng một người có thể bị gộp thành một câu.
 - Tiếng Nhật là thử nghiệm.
-- Ảnh mờ hoặc chụp nghiêng làm app đọc sai nhiều hơn.
+- Ảnh mờ hoặc chụp nghiêng làm app đọc sai nhiều hơn. Phần làm nét chỉ giúp mắt nhìn rõ hơn, không lấy lại được chi tiết đã mất.
 - App chỉ để đọc, không xuất trang đã dịch.
 
 ## Dữ liệu nằm ở đâu

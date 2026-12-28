@@ -1,9 +1,9 @@
 {
-  "version": "0.2.0",
-  "file": "0.2.0/TruyenDich.exe",
-  "size": 76583912,
-  "sha256": "c210a0514cc1d34367709f8ff65877e42fca18a3364846514141b58e255743df",
+  "version": "0.3.0",
+  "file": "0.3.0/TruyenDich.exe",
+  "size": 76597399,
+  "sha256": "1c70170049b8abb251357a4102824cf692865b4c9389543fb5614e7f9b730f3e",
   "notes": [
-    "App tự dịch khi bạn thả ảnh vào, chữ đẹp hơn và tự cập nhật."
+    "Tự làm nét ảnh khi đọc: trắng giấy, rõ chữ, thẳng trang. Nhấn N để xem ảnh gốc."
   ]
 }
