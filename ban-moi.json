@@ -1,9 +1,9 @@
 {
-  "version": "0.3.0",
-  "file": "0.3.0/TruyenDich.exe",
-  "size": 76597399,
-  "sha256": "1c70170049b8abb251357a4102824cf692865b4c9389543fb5614e7f9b730f3e",
+  "version": "0.3.1",
+  "file": "0.3.1/TruyenDich.exe",
+  "size": 76601734,
+  "sha256": "e945dc914f854a7abd08e404a2bab3f3d7f51d01c2d18d134e727894dcaad8cc",
   "notes": [
-    "Tự làm nét ảnh khi đọc: trắng giấy, rõ chữ, thẳng trang. Nhấn N để xem ảnh gốc."
+    "Gemini dịch nhanh hơn, chậm hoặc bận thì app tự đổi model và tự thử lại, bạn không cần bấm gì."
   ]
 }

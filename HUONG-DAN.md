@@ -1,4 +1,4 @@
-# Truyện Dịch 0.3.0: hướng dẫn dùng
+# Truyện Dịch 0.3.1: hướng dẫn dùng
 
 App đọc truyện trên Windows. Bạn thả ảnh vào, app tự đọc chữ, tự nhận nhân vật, tự dịch rồi hiện bản tiếng Việt đè lên trang. Ảnh gốc không bị sửa.
 
@@ -19,7 +19,7 @@ Kéo ảnh hoặc cả thư mục thả vào cửa sổ. Bấm **Mở ảnh** ha
 
 - Tự đoán truyện tiếng Anh hay tiếng Nhật.
 - Tự nhận nhân vật và cách xưng hô, rồi giữ nguyên cho các chương sau của cùng bộ.
-- Hết lượt trong phút thì tự chờ. Hết lượt trong ngày thì tự đổi sang model Gemini khác còn lượt.
+- Model Gemini nào chậm, bận hoặc hết lượt thì tự đổi sang model khác. Mọi model đều kẹt thì app chờ rồi tự thử lại, bạn không cần bấm gì.
 - Trang nào dịch xong thì hiện ngay. Tắt app giữa chừng thì lần sau thả lại ảnh đó, app dịch tiếp phần còn lại.
 
 Để ảnh theo kiểu `Tên truyện\Tập 01\01.png` thì app tự lấy tên bộ từ tên thư mục và nhớ nhân vật theo bộ. App nhận PNG, JPG, WebP và BMP.
@@ -50,7 +50,7 @@ Mỗi lần mở, app tự xem có bản mới không và tải sẵn. Tải xon
 
 | Cách | Chi phí | Ghi chú |
 |---|---|---|
-| Gemini (mặc định) | Có gói miễn phí, giới hạn số lượt mỗi ngày | Ở gói miễn phí, Google được dùng nội dung bạn gửi để cải thiện sản phẩm. |
+| Gemini (mặc định) | Có gói miễn phí, giới hạn số lượt mỗi ngày | App dùng Gemini 3.5 Flash-Lite trước vì nhanh và nhiều lượt. Bản Flash có thể dịch kỹ hơn, nhưng ở gói miễn phí hay chậm và ít lượt. Ở gói miễn phí, Google được dùng nội dung bạn gửi để cải thiện sản phẩm. |
 | Claude | Trả theo lượng dùng | Key lấy tại platform.claude.com, phải nạp tiền và tách riêng với gói Claude để chat. Ước tính 20 trang: Opus 5.6 khoảng 1,2 USD, Sonnet 5.6 khoảng 0,6 USD, Haiku 5.5 khoảng 0,03 USD. Đây là số tính từ bảng giá, chưa đo bằng lượt dịch thật. Opus 5.6 yêu cầu Anthropic lưu dữ liệu gửi lên 30 ngày. |
 | Tự chép và dán | Miễn phí | Không cần key nhưng không tự động. |
 
@@ -68,7 +68,7 @@ Mỗi lần mở, app tự xem có bản mới không và tải sẵn. Tải xon
 
 ## Những chỗ còn yếu
 
-- **Chưa thử trên máy Windows thật và chưa thử với key thật.** App mới chạy qua bộ giả lập Windows, còn phần dịch thử bằng câu trả lời mẫu, nên chưa biết chất lượng dịch thực tế.
+- **Phần dịch mới được thử bằng câu trả lời mẫu**, chưa thử bằng key thật, nên chưa biết chất lượng dịch thực tế. App được thử trên bộ giả lập Windows trước khi đăng.
 - Tiếng động vẽ nghiêng hoặc cách điệu hay bị bỏ sót hoặc đọc sai.
 - Hai bóng thoại dính nhau của cùng một người có thể bị gộp thành một câu.
 - Tiếng Nhật là thử nghiệm.
